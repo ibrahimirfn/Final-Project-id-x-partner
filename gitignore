@@ -1,0 +1,20 @@
+# Data (terlalu besar untuk GitHub — unduh dari Kaggle)
+*.csv
+*.zip
+*.xlsx
+data/
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
