@@ -107,10 +107,10 @@ python script/credit_risk_idx_partners_v2.py
 
 ## 👤 Author
 
-**[Nama Lengkap]** — Data Scientist Virtual Internship, ID/X Partners × Rakamin Academy.
+**Ibrahim Irfanul Haq** — Data Scientist Virtual Internship, ID/X Partners × Rakamin Academy.
 
-- LinkedIn: [tautan]
-- Notebook (Kaggle): [tautan]
+- LinkedIn: https://www.linkedin.com/in/ibrahimirfanulhaq/
+- Notebook (Kaggle): https://www.kaggle.com/ibrahimirfanulhaq
 
 ---
 *Dataset & studi kasus merupakan bagian dari Project-Based Internship Rakamin Academy × ID/X Partners.*
